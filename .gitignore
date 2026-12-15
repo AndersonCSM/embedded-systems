@@ -1,3 +1,7 @@
+.agent/
+.agents/
+.antigravity/
+
 # Build artifacts and outputs
 build/
 output_files/
@@ -7,14 +11,19 @@ output_files/
 *.rpt
 *.log
 
-# Quartus (Intel Altera) specific
+# Quartus Intel Altera
 *.qws
 *.qarlog
-*.rpt
 *.summary
 db/
 incremental_db/
 *.qpf.bak
+*.sof
+*.pof
+*.pin
+*.jdi
+*.sld
+*.done
 
 # Simulation artifacts
 simulation/
@@ -32,8 +41,7 @@ gabarito/
 *.swo
 
 # IDE specific
-# Heavy toolchains - installed globally at /home/tools/oss-cad-suite/ (not versioned)
-# These patterns kept for safety if local installation exists
+# Heavy toolchains are installed globally and never versioned
 oss-cad-suite/
 **/oss-cad-suite/
 .vscode/
@@ -51,6 +59,3 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
-
-# Copilot
-.antigravity
