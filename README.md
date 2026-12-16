@@ -11,16 +11,16 @@ embedded-systems/
 ├── LICENSE
 ├── README.md
 ├── course/                        # Class material by teaching unit
-│   ├── unidade_01/                # Digital systems with SystemVerilog and Quartus
-│   └── unidade_02/                # Microcontroller lectures and assessments
+│   ├── unit-01/                   # Digital systems with SystemVerilog and Quartus
+│   └── unit-02/                   # Microcontroller lectures and assessments
 ├── docs/                          # Setup guides and documentation index
 ├── embarcatech/                   # EmbarcaTech program assignments
-│   └── tarefa_03/                 # Audible pedestrian crossing signal system
+│   └── task-03/                   # Audible pedestrian crossing signal system
 ├── embedded/                      # Microcontroller projects grouped by board
 │   ├── keystudio/                 # KeyStudio kit practices p00 to p35
 │   └── pico/                      # Raspberry Pi Pico projects in C with CMake
 └── scripts/
-    └── raspberry_zero_2w/         # First boot provisioning scripts
+    └── raspberry-zero-2w/         # First boot provisioning scripts
 ```
 
 ## Directory Notes
